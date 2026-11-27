@@ -1,10 +1,12 @@
 # Ms. Peet's Treats Website
 
-Production static website for **Ms. Peet's Treats** ("made with love"), built in the approved Sweet-Shop Pop! style with zero build steps or external frameworks.
+Production static website for **Ms. Peet's Treats** ("made with love"), living at `personal-projects/ms-peets-treats/`. Built in the approved Sweet-Shop Pop! style with zero build steps or external frameworks.
+
+See [PROJECT_NOTES.md](PROJECT_NOTES.md) for current build status, live unlisted preview info, verified asset/menu inventory, and the owner launch checklist.
 
 ## 1. Run Local Preview
 
-From this folder (`C:\TitanIQ\Innovation\ms-peets-treats-website`):
+From this folder (`personal-projects/ms-peets-treats/`):
 
 ```powershell
 node serve.mjs
@@ -31,4 +33,4 @@ This is a static site (`index.html`, `css/`, `js/`, `assets/`) with no build ste
 
 - **Vercel:** Run `vercel` inside this folder (or connect a GitHub repo to Vercel with Framework Preset = `Other` and Output Directory = `.`).
 - **Cloudflare Pages:** Connect the repo or upload this folder directly with Build Command left blank and Build Output Directory set to `.`.
-- **Custom domain:** Point your domain (for example `mspeetstreats.com`) in Vercel or Cloudflare Pages once purchased.
+- **Custom domain:** Point your domain (for example `mspeetstreats.com`) in Vercel or Cloudflare Pages once purchased, and remove `noindex` from `index.html` and `robots.txt` when ready to go public.
